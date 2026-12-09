@@ -42,11 +42,11 @@ from __future__ import annotations
 
 class LLNode:
     val: int
-    next: "LLNode | None"
-    prev: "LLNode | None"
+    next: LLNode | None
+    prev: LLNode | None
 
     def __init__(
-        self, val: int, next: "LLNode | None" = None, prev: "LLNode | None" = None
+        self, val: int, next: LLNode | None = None, prev: LLNode | None = None
     ):
         self.val = val
         self.next = next
@@ -56,8 +56,8 @@ class LLNode:
 class MyLinkedList:
 
     def __init__(self):
-        self.head: 'LLNode | None' = None
-        self.tail: 'LLNode | None' = None
+        self.head: LLNode | None = None
+        self.tail: LLNode | None = None
 
     def get(self, index: int) -> int:
         last_index = 0

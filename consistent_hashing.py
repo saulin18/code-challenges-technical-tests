@@ -1,7 +1,8 @@
-from dataclasses import dataclass
-from typing import List, Dict
 import bisect
 import hashlib
+from dataclasses import dataclass
+from typing import Dict, List
+
 
 @dataclass
 class Server:
